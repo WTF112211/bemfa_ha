@@ -14,4 +14,4 @@
 
 ## 配置说明
 
-见https://github.com/bemfa/bemfa_cloud_ha
+由https://github.com/bemfa/bemfa_cloud_ha项目修改而来
