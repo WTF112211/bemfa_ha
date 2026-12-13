@@ -2,7 +2,7 @@
   "domain": "bemfa_cloud",
   "name": "Bemfa_ha_haier",
   "codeowners": [
-    "@bemfa"
+    "WTF112211"
   ],
   "config_flow": true,
   "dependencies": [
