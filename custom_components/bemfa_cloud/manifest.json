@@ -1,6 +1,6 @@
 {
   "domain": "bemfa_cloud",
-  "name": "Bemfa Cloud",
+  "name": "Bemfa_ha_haier",
   "codeowners": [
     "@bemfa"
   ],
@@ -8,10 +8,10 @@
   "dependencies": [
     "application_credentials"
   ],
-  "documentation": "https://github.com/bemfa/bemfa_cloud_ha",
+  "documentation": "https://github.com/WTF112211/bemfa_ha",
   "integration_type": "hub",
   "iot_class": "cloud_push",
-  "issue_tracker": "https://github.com/bemfa/bemfa_cloud_ha/issues",
+  "issue_tracker": "https://github.com/WTF112211/bemfa_ha/issues",
   "requirements": [],
-  "version": "0.1.21"
+  "version": "9.9.0"
 }
